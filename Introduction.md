@@ -1,6 +1,6 @@
 # Table of Contents
-1. [My Topic Title](#Welcome-to-the-amlt-wiki)
-2. [My Topic Subtitle](#About-Me)
+1. [Welcome](#Welcome-to-the-amlt-wiki)
+2. [About Me](#About-Me)
 
 
 
