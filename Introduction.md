@@ -1,3 +1,3 @@
 Welcome to the amlt wiki!
 
-mailto:angelamaeting@gmail.com
+[angelamaeting@gmail.com](mailto:angelamaeting@gmail.com)
